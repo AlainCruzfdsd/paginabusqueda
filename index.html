@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Recomendación Académica</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>Sistema de Recomendación de Recursos Académicos</h1>
+<p>Proyecto de investigación sobre apoyo a la búsqueda de recursos académicos.</p>
+</header>
+
+<section class="card">
+<h2>Descripción</h2>
+<p>Esta página presenta una propuesta de sistema de recomendación basado en contenido para estudiantes universitarios.</p>
+</section>
+
+<section class="card">
+<h2>Búsqueda de recursos</h2>
+<select id="area">
+<option value="ingenieria">Ingeniería</option>
+<option value="derecho">Derecho</option>
+<option value="administracion">Administración</option>
+</select>
+<input id="palabra" placeholder="Palabra clave">
+<button onclick="buscar()">Buscar</button>
+<div id="resultado"></div>
+</section>
+
+<section class="card">
+<h2>Resultados de la investigación</h2>
+<ul>
+<li>100% utiliza Internet para buscar información académica.</li>
+<li>65% tarda entre 30 minutos y más de una hora en encontrar recursos útiles.</li>
+<li>93% mostró interés en utilizar un sistema de recomendación.</li>
+</ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
